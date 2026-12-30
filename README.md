@@ -98,10 +98,9 @@ Install or configure the following before running Eventra:
 Open a terminal and run:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ishikadharpure0523-ship-it/Eventra
 ```
 
-Replace `YOUR_GITHUB_REPOSITORY_URL` with the HTTPS URL of your Eventra repository.
 
 ### 2. Import the Project into Eclipse
 
