@@ -1,0 +1,27 @@
+
+# Eclipse workspace metadata
+.metadata/
+
+# Compiled Java files and build output
+bin/
+target/
+build/
+*.class
+
+# Temporary and operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Local launch configurations
+*.launch
+
+# Packaged deployment files
+*.war
